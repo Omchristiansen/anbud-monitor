@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:39:05+00:00",
+ "updated": "2026-12-16T15:34:14+00:00",
  "notices": [
   {
    "id": "2021-312453",
@@ -1210,7 +1210,7 @@
    "matched_keywords": [],
    "first_seen": "2026-11-11",
    "last_seen": "2026-12-16",
-   "still_listed": true
+   "still_listed": false
   },
   {
    "id": "2026-117583",
@@ -1253,7 +1253,7 @@
    ],
    "first_seen": "2026-11-12",
    "last_seen": "2026-12-16",
-   "still_listed": true
+   "still_listed": false
   },
   {
    "id": "2026-117620",
@@ -1422,7 +1422,7 @@
    ],
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-16",
-   "still_listed": true
+   "still_listed": false
   },
   {
    "id": "2026-117973",
@@ -1466,7 +1466,7 @@
    "matched_keywords": [],
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-16",
-   "still_listed": true
+   "still_listed": false
   },
   {
    "id": "2026-118028",
@@ -2256,6 +2256,46 @@
    "matched_keywords": [
     "arbeidsklær",
     "arbeidstøy"
+   ],
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "still_listed": true
+  },
+  {
+   "id": "2026-119402",
+   "title": "Digitale læringsressurser til videregående opplæring",
+   "buyer": "Trøndelag Fylkeskommune",
+   "description": "Trøndelag fylkeskommune har behov for en felles, webbasert portal for anskaffelse, tilgjengeliggjøring, administrasjon og forvaltning av digitale læremidler og læringsressurser til bruk i videregående opplæring. Formålet med anskaffelsen er å sikre elever, lærere og skoleledelse enkel, sikker og effektiv tilgang til et bredt utvalg av digitale læremidler og læringsressurser som støtter gjeldende læreplanverk og pedagogiske behov. Løsningen skal bidra til at skolene kan ta i bruk relevante og oppdaterte læremidler fra ulike forlag og leverandører, samtidig som lærernes pedagogiske frihet ivaretas. Portalen skal gi skoleeier og skolene en effektiv og oversiktlig løsning for innkjøp, lisensfor…",
+   "type": "ANNOUNCEMENT_OF_COMPETITION",
+   "status": "ACTIVE",
+   "published": "2026-12-16",
+   "deadline": "2027-01-29T11:00:00Z",
+   "value": 50000000.0,
+   "currency": "NOK",
+   "tier": 2,
+   "matched_cpv": [],
+   "matched_keywords": [
+    "trykksaker"
+   ],
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "still_listed": true
+  },
+  {
+   "id": "2026-119409",
+   "title": "Anskaffelse av tidsskriftagent",
+   "buyer": "Departementenes sikkerhets- og serviceorganisasjon",
+   "description": "Formålet med anskaffelsen er å skaffe en tidsskriftagent som kan administrere og håndtere tidsskriftabonnementene til Departementenes bibliotek, samt departementsfelleskapet, slik at det kan forenkle dagens administrasjon av avis- og digitale tidsskrifter. Tidsskriftagenten skal administrere og håndtere departementsfelleskapet tidsskriftabonnementer, slik at det er mulig å holde oversikt over departementsfelleskapet løpende abonnementer med tanke på antall og utgifter knyttet til abonnementene, oppfølging av feilleveringer og andre eventuelle problemer som måtte oppstå med tidsskriftleverandører. Tjenesteleverandøren må kunne overta hele porteføljen til Departementenes bibliotek, i tillegg…",
+   "type": "ANNOUNCEMENT_OF_COMPETITION",
+   "status": "ACTIVE",
+   "published": "2026-12-16",
+   "deadline": "2027-01-21T11:00:00Z",
+   "value": 7000000.0,
+   "currency": "NOK",
+   "tier": 2,
+   "matched_cpv": [],
+   "matched_keywords": [
+    "trykksaker"
    ],
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16",
