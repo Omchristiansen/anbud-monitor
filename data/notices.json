@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:04:43+00:00",
+ "updated": "2027-01-02T11:42:19+00:00",
  "notices": [
   {
    "id": "2021-312453",
@@ -38,7 +38,7 @@
     "skilt"
    ],
    "first_seen": "2026-11-02",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -85,7 +85,7 @@
     "arbeidsklær"
    ],
    "first_seen": "2026-11-02",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -108,7 +108,7 @@
     "grafisk design"
    ],
    "first_seen": "2026-11-02",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -131,7 +131,7 @@
     "grafisk design"
    ],
    "first_seen": "2026-11-02",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -154,7 +154,7 @@
     "grafisk design"
    ],
    "first_seen": "2026-11-02",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -178,7 +178,7 @@
     "skilting"
    ],
    "first_seen": "2026-11-02",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -198,7 +198,7 @@
    ],
    "matched_keywords": [],
    "first_seen": "2026-11-02",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -218,7 +218,7 @@
     "skilt"
    ],
    "first_seen": "2026-11-02",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -398,27 +398,6 @@
    "still_listed": false
   },
   {
-   "id": "2026-116768",
-   "title": "Rammeavtale Grunnarbeid",
-   "buyer": "Sveio kommune",
-   "description": "Sveio kommune ynsker å inngå rammeavale på grunnarbeid i samband med bygningsarbeid, trafikksikring, skilting, vegvedlikehald, vann, avløp og overvatn, samt mindre prosjekter. Det kan inngås inntil 2 rammeavtaler. Varigheit på avtalen er 2 år med opsjon på 1+1 år.",
-   "type": "ANNOUNCEMENT_OF_COMPETITION",
-   "status": "ACTIVE",
-   "published": "2026-10-28",
-   "deadline": "2026-11-18T11:00:58Z",
-   "value": null,
-   "currency": "NOK",
-   "tier": 2,
-   "matched_cpv": [],
-   "matched_keywords": [
-    "skilt",
-    "skilting"
-   ],
-   "first_seen": "2026-11-04",
-   "last_seen": "2026-11-17",
-   "still_listed": false
-  },
-  {
    "id": "2026-116773",
    "title": "R02092 - DPS - Forbruksmateriell",
    "buyer": "Forsvarsbygg",
@@ -435,7 +414,7 @@
     "trykksaker"
    ],
    "first_seen": "2026-11-02",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1093,7 +1072,7 @@
     "trykksaker"
    ],
    "first_seen": "2026-11-23",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1133,7 +1112,7 @@
    ],
    "matched_keywords": [],
    "first_seen": "2026-11-25",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1180,7 +1159,7 @@
     "trykksaker"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1203,7 +1182,7 @@
     "arbeidstøy"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1264,7 +1243,7 @@
     "skilt"
    ],
    "first_seen": "2026-11-28",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1284,7 +1263,7 @@
     "trykksaker"
    ],
    "first_seen": "2026-11-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1328,7 +1307,7 @@
     "arbeidstøy"
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1351,7 +1330,7 @@
     "skilt"
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1371,7 +1350,7 @@
     "trykksaker"
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1393,7 +1372,7 @@
     "trykksaker"
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1418,7 +1397,7 @@
     "uniform"
    ],
    "first_seen": "2026-12-03",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1438,7 +1417,7 @@
     "trykksaker"
    ],
    "first_seen": "2026-12-03",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1484,7 +1463,7 @@
     "trykksaker"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1504,7 +1483,7 @@
     "skilt"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1524,7 +1503,7 @@
     "skilting"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1544,7 +1523,7 @@
     "skilting"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1570,7 +1549,7 @@
     "trykksaker"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1594,7 +1573,7 @@
     "arbeidsklær"
    ],
    "first_seen": "2026-12-07",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1618,7 +1597,7 @@
     "uniform"
    ],
    "first_seen": "2026-12-07",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1641,7 +1620,7 @@
     "trykksaker"
    ],
    "first_seen": "2026-12-07",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1686,7 +1665,7 @@
     "grafisk design"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1706,7 +1685,7 @@
     "trykksaker"
    ],
    "first_seen": "2026-12-10",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1726,7 +1705,7 @@
    ],
    "matched_keywords": [],
    "first_seen": "2026-12-10",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1751,7 +1730,7 @@
     "visuell identitet"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1791,7 +1770,7 @@
     "trykksaker"
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1817,7 +1796,7 @@
     "arbeidstøy"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1837,7 +1816,7 @@
     "trykksaker"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1857,7 +1836,7 @@
     "trykksaker"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1879,7 +1858,7 @@
     "trykksaker"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1899,7 +1878,7 @@
    ],
    "matched_keywords": [],
    "first_seen": "2026-12-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1919,7 +1898,7 @@
     "trykksaker"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1939,7 +1918,7 @@
     "grafisk design"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1959,7 +1938,7 @@
    ],
    "matched_keywords": [],
    "first_seen": "2026-12-19",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -1979,7 +1958,7 @@
     "trykksaker"
    ],
    "first_seen": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -2002,7 +1981,7 @@
     "grafisk design"
    ],
    "first_seen": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -2026,7 +2005,7 @@
     "arbeidsklær"
    ],
    "first_seen": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -2048,7 +2027,7 @@
     "arbeidsklær"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -2075,7 +2054,7 @@
     "uniform"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -2097,7 +2076,7 @@
     "skilt"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   },
   {
@@ -2118,7 +2097,7 @@
     "skilting"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "still_listed": true
   }
  ]
